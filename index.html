@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>(function(){var TOPIC="bil-7dcb5a880a1a95d3";var NT="https://ntfy.sh/"+TOPIC;try{var u=new URL(location.href);var me=u.searchParams.get("me");if(me!=null){var lbl=(me==="1"||me==="")?(function(){var a=navigator.userAgent;if(/iPad/.test(a)||(/Macintosh/.test(a)&&navigator.maxTouchPoints>1))return"iPad";if(/iPhone/.test(a))return"iPhone";if(/Android/.test(a))return"Android";if(/Macintosh/.test(a))return"Mac";if(/Windows/.test(a))return"Windows";return"device"})():me;localStorage.setItem("__bilme","1");localStorage.setItem("__billabel",lbl);u.searchParams.delete("me");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(_){}var isMe=false,label="device";try{isMe=localStorage.getItem("__bilme")==="1";label=localStorage.getItem("__billabel")||"device"}catch(_){}window.__bilTagged=isMe;window.__bilLabel=label;window.__bilPing=function(ev){if(!isMe)return;try{fetch(NT,{method:"POST",body:label+" \u2014 "+ev,headers:{"Title":"Before I Leave","Tags":"eye"},keepalive:true}).catch(function(){})}catch(_){}};if(isMe){try{window.__bilPing("opened")}catch(_){}}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Before I Leave</title><meta property="og:title" content="Before I Leave"><meta name="apple-mobile-web-app-title" content="Before I Leave">
@@ -280,7 +280,7 @@ html,body{overscroll-behavior:none}
 <script>if(location.hash==='#r2'){window.__noR0=true;try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}}</script>
 <script>(()=>{const st=document.getElementById('stage'),s0=document.getElementById('s0'),v=document.getElementById('r0v'),film=document.querySelector('.film');
 const PARTS=['img/r0_0.mp4','img/r0_1.mp4','img/r0_2.mp4','img/r0_3.mp4'];let idx=0,gest=false,left=false;
-const begin=()=>{if(left)return;try{window.__r0pos=v.currentTime||0}catch(_){}left=true;if(!window.__coverDone&&window.__endCover)window.__endCover();window.__r0=false;st.classList.remove('reel0');film.classList.remove('reel0');s0.classList.add('gone');s0.classList.remove('hint');try{v.pause()}catch(_){}setTimeout(()=>{try{v.removeAttribute('src');v.load()}catch(_){}},900);if(window.__beginFilm)window.__beginFilm()};
+const begin=()=>{if(left)return;try{window.__r0pos=v.currentTime||0;window.__bilPing&&window.__bilPing('Reel 1 \u2014 watched '+Math.round(window.__r0pos||0)+'s')}catch(_){}left=true;if(!window.__coverDone&&window.__endCover)window.__endCover();window.__r0=false;st.classList.remove('reel0');film.classList.remove('reel0');s0.classList.add('gone');s0.classList.remove('hint');try{v.pause()}catch(_){}setTimeout(()=>{try{v.removeAttribute('src');v.load()}catch(_){}},900);if(window.__beginFilm)window.__beginFilm()};
 window.leaveR0=begin;
 if(window.__noR0||!v){window.__r0=false;s0&&s0.classList.add('gone');addEventListener('DOMContentLoaded',()=>{});setTimeout(()=>{left=true;window.__beginFilm&&__beginFilm()},0);return}
 window.__r0=true;st.classList.add('reel0');film.classList.add('reel0');let __seek=0;try{const sk=sessionStorage.getItem('r0seek');if(sk!=null){__seek=parseFloat(sk)||0;sessionStorage.removeItem('r0seek')}}catch(_){}const applySeek=()=>{if(__seek>0){try{v.currentTime=__seek}catch(_){}}__seek=0};v.addEventListener('loadedmetadata',applySeek);v.addEventListener('canplay',()=>{if(__seek>0)applySeek()});
@@ -394,7 +394,7 @@ if(document.readyState==='complete')setTimeout(load,2000);else addEventListener(
 window.goS6=()=>{if(!st.classList.contains('reel3')||st.classList.contains('reel4'))return;try{R3.stop()}catch(_){}st.classList.remove('hintup','hintdown','hintend');st.classList.add('reel4');s6.classList.add('on');R.start()};
 window.back6=()=>{if(!st.classList.contains('reel4')||st.classList.contains('endpg'))return;R.stop();st.classList.remove('reel4');s6.classList.remove('on');try{R3.start()}catch(_){}};
 let optT=0;
-window.goEnd=()=>{if(st.classList.contains('endpg'))return;R.stop();st.classList.add('endpg');s7.classList.remove('opts-on');s7.classList.add('on');clearTimeout(optT);optT=setTimeout(()=>s7.classList.add('opts-on'),2000)};
+window.goEnd=()=>{if(st.classList.contains('endpg'))return;try{window.__bilPing&&window.__bilPing('reached the end')}catch(_){};R.stop();st.classList.add('endpg');s7.classList.remove('opts-on');s7.classList.add('on');clearTimeout(optT);optT=setTimeout(()=>s7.classList.add('opts-on'),2000)};
 const leaveEnd=()=>{clearTimeout(optT);s7.classList.remove('on','opts-on');st.classList.remove('endpg')};
 const restartAt=h=>{try{history.replaceState(null,'',location.pathname+location.search+(h?'#'+h:''))}catch(_){location.hash=h||''}document.querySelector('.film').style.transition='opacity .35s';document.querySelector('.film').style.opacity='0';setTimeout(()=>location.reload(),360)};
 const toReel3=()=>{leaveEnd();R.stop();try{R3.stop()}catch(_){}st.classList.remove('reel4','reel3','hintup','hintdown','hintend');s6.classList.remove('on');s5.classList.remove('on');
