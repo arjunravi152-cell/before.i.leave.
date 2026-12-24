@@ -288,7 +288,7 @@ const HLS='r0/index.m3u8',HEVC='video/mp4; codecs="avc1.640028,mp4a.40.2"';
 const kick=()=>{if(window.__coverDone)play();else window.__afterCover=play};
 if(v.canPlayType('application/vnd.apple.mpegurl')){hlsMode=true;v.src=HLS;v.addEventListener('error',()=>{if(hlsMode&&v.src.indexOf('m3u8')>=0)fallback()},{once:true});kick()}
 else if(window.MediaSource&&MediaSource.isTypeSupported&&MediaSource.isTypeSupported(HEVC)){const sc=document.createElement('script');sc.src='hls.min.js';
-sc.onload=()=>{try{if(window.Hls&&Hls.isSupported()){hlsMode=true;const h=new Hls({maxBufferLength:40});h.on(Hls.Events.ERROR,(e,d)=>{if(d&&d.fatal){try{h.destroy()}catch(_){}fallback()}});h.loadSource(HLS);h.attachMedia(v);kick()}else fallback()}catch(_){fallback()}};sc.onerror=fallback;document.head.appendChild(sc)}
+sc.onload=()=>{try{if(window.Hls&&Hls.isSupported()){hlsMode=true;const h=new Hls({maxBufferLength:30});h.on(Hls.Events.ERROR,(e,d)=>{if(d&&d.fatal){try{h.destroy()}catch(_){}fallback()}});h.loadSource(HLS);h.attachMedia(v);kick()}else fallback()}catch(_){fallback()}};sc.onerror=fallback;document.head.appendChild(sc)}
 else fallback();
 const sync=()=>{if(window.__r0&&gest)v.muted=!!window.__um};setInterval(sync,200);
 const g=()=>{if(!window.__r0)return;if(!window.__coverDone&&window.__endCover)window.__endCover();if(!gest){gest=true;v.muted=!!window.__um;const p=v.play();if(p&&p.catch)p.catch(()=>{})}else if(v.paused&&!v.ended&&!v.__mp)play()};
