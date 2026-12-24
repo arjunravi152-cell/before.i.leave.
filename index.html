@@ -409,7 +409,7 @@ return R})();
 const sync=()=>{film.classList.toggle('reel0',st.classList.contains('reel0'));const r4=st.classList.contains('reel4'),r3=st.classList.contains('reel3')&&!r4;film.classList.toggle('reel4',r4);film.classList.toggle('reel3',r3);film.classList.toggle('reel2',st.classList.contains('swiped')&&!st.classList.contains('reel3'));film.classList.toggle('endpg',st.classList.contains('endpg'))};
 new MutationObserver(sync).observe(st,{attributes:true,attributeFilter:['class']});sync();
 document.querySelectorAll('.ri').forEach(b=>{['pointerdown','pointerup','touchstart','touchend'].forEach(ev=>b.addEventListener(ev,e=>e.stopPropagation(),{passive:true}));
-b.addEventListener('click',e=>{e.stopPropagation();if(b.classList.contains('lk')){const on=b.classList.toggle('on');{const n=+b.dataset.n+(on?1:0),t=String(n);b.querySelector('span').textContent=b.closest('.r1,.r3,.r4')?t.slice(0,-2)+','+t.slice(-2):n.toLocaleString('en-US')}}else if(b.classList.contains('sv'))b.classList.toggle('on')})})}
+b.addEventListener('click',e=>{e.stopPropagation();if(b.classList.contains('lk'))b.classList.toggle('on');else if(b.classList.contains('sv'))b.classList.toggle('on')})})}
 </script>
 <script>
 {
