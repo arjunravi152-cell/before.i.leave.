@@ -734,7 +734,7 @@ if(on(st,'reel4')&&on(g('s6'),'on'))return{v:g('r5v'),R:window.R5};
 if(on(st,'reel3')&&on(g('s5'),'on')&&!on(st,'reel4'))return{v:g('r3v'),R:window.R3};
 if(on(st,'reel0')&&window.__coverDone&&window.__r0)return{v:g('r0v'),R:null};
 return null;};
-const ICON={play:'<path d="M16 10v28l22-14z"/>',pause:'<path d="M14 10h8v28h-8zM26 10h8v28h-8z"/>',rew:'<path d="M12 24l14-9v18zM26 24l14-9v18z" transform="scale(-1,1) translate(-48,0)"/><text x="24" y="40" font-size="11" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif">10</text>'};
+const ICON={play:'<path d="M16 10v28l22-14z"/>',pause:'<path d="M14 10h8v28h-8zM26 10h8v28h-8z"/>',rew:'<g transform="translate(0,-3)"><path d="M23 15 L11 23 L23 31 Z"/><path d="M38 15 L26 23 L38 31 Z"/></g><text x="24" y="42" font-size="12" font-weight="700" text-anchor="middle" fill="#fff" font-family="Inter,system-ui,sans-serif">10</text>'};
 const flash=t=>{if(!fx)return;fxs.innerHTML=ICON[t]||'';fx.classList.remove('show');void fx.offsetWidth;fx.classList.add('show')};
 const toggle=c=>{const v=c.v;if(v.paused){v.__mp=false;try{v.play()}catch(_){}if(c.R&&c.R.try)setTimeout(c.R.try,40);flash('play')}else{v.__mp=true;try{v.pause()}catch(_){}if(c.R&&c.R.stopAudio)c.R.stopAudio();flash('pause')}};
 const rewind=c=>{const v=c.v;try{v.currentTime=Math.max(0,(v.currentTime||0)-10)}catch(_){}if(c.R&&c.R.stopAudio){c.R.stopAudio();if(c.R.try)setTimeout(c.R.try,60)}if(!v.paused||!v.__mp){v.__mp=false;try{v.play()}catch(_){}}flash('rew')};
