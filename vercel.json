@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/p", "destination": "https://ntfy.sh/bil-7dcb5a880a1a95d3/publish" }
+  ]
+}
