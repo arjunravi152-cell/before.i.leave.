@@ -56,11 +56,11 @@ html,body{margin:0;height:100%;background:#000;color:#efe9de;font:15px/1.5 Inter
 .s3q{margin:0;max-width:34em;text-align:center;font:italic 500 19px/1.42 'Cormorant Garamond',Georgia,serif;color:#f7efe1;opacity:0;transform:translateY(8px);transition:opacity 2s 1.6s,transform 2s 1.6s}
 .stage.three .s3q{opacity:1;transform:none}
 .stage.done #s3{opacity:0;transition:opacity 4s}
-#s4{position:absolute;inset:0;z-index:12;background:#000;transform:translateY(100%);pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1)}
+#s4{position:absolute;inset:0;z-index:12;background:#000;transform:translateY(calc(100% + 3px));pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1)}
 #s4.on{transform:none}
 #s4.s4fb{background:#000 url(img/last.jpg) center/contain no-repeat}#s4.s4fb canvas{opacity:0}
 #s3{transition:opacity 2s,transform .75s cubic-bezier(.22,.8,.2,1)}
-.stage.swiped #s3{transform:translateY(-100%)}
+.stage.swiped #s3{transform:translateY(calc(-100% - 3px))}
 .s4title{position:absolute;z-index:2;top:calc(14px + env(safe-area-inset-top,0px));left:0;right:0;padding:0 22px;text-align:center;pointer-events:none;opacity:0;transform:translateY(-6px);transition:opacity 1.2s 1s,transform 1.2s 1s}
 #s4.on .s4title{opacity:1;transform:none}
 .s4title b{display:block;font:700 26px/1.15 Inter,system-ui,sans-serif;letter-spacing:.01em;color:#fff;text-shadow:0 2px 6px #000,0 0 18px rgba(0,0,0,.9)}
@@ -175,12 +175,12 @@ html,body{margin:0;height:100%;background:#000;color:#efe9de;font:15px/1.5 Inter
 #buf.on{opacity:1}
 #buf span{display:block;width:100%;height:100%;border-radius:50%;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;animation:bufspin .8s linear infinite}
 @keyframes bufspin{to{transform:rotate(360deg)}}
-#s6{position:absolute;inset:0;z-index:15;background:#000;transform:translateY(100%);pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1);display:flex;align-items:center;justify-content:center}
+#s6{position:absolute;inset:0;z-index:15;background:#000;transform:translateY(calc(100% + 3px));pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1);display:flex;align-items:center;justify-content:center}
 #s6.on{transform:none}
 #s6 video{width:100%;height:100%;object-fit:cover;display:block;background:#000;transition:opacity 2s ease}
 #s6 video.fade{opacity:.35}
 #s6.hint .s6hint{opacity:1}
-.stage.reel4 #s5.on{transform:translateY(-100%)}
+.stage.reel4 #s5.on{transform:translateY(calc(-100% - 3px))}
 #s7{position:absolute;inset:0;z-index:30;background:#000;opacity:0;pointer-events:none;transition:opacity 1s ease;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 0 84px;box-sizing:border-box;overflow-y:auto}
 #s7.on{opacity:1;pointer-events:auto}
 .yours{margin:0 0 28px;color:#fff;font:400 28px/1.35 Georgia,'Times New Roman',serif;font-style:italic;text-align:center;letter-spacing:.01em}
@@ -212,7 +212,7 @@ html,body{margin:0;height:100%;background:#000;color:#efe9de;font:15px/1.5 Inter
 .cv-bar{width:180px}.cv-bar i{display:block;height:100%;width:0;background:#fff;border-radius:2px;transition:width .25s ease}.cv-pct{display:block;margin-top:10px;font:600 13px/1 -apple-system,system-ui,sans-serif;letter-spacing:.08em;color:rgba(255,255,255,.72)}
 @keyframes cvb{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
 #s0{position:absolute;inset:0;z-index:20;background:#000;display:flex;align-items:center;justify-content:center;transition:transform .75s cubic-bezier(.22,.8,.2,1);touch-action:none}
-#s0.gone{transform:translateY(-100%);pointer-events:none}
+#s0.gone{transform:translateY(calc(-100% - 3px));pointer-events:none}
 #s0 video{width:100%;height:auto;max-height:100%;display:block;background:#000}
 .s0hint{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);color:#fff;font:600 13px Inter,system-ui,sans-serif;opacity:0;transition:opacity .4s;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .s0hint i{width:10px;height:10px;border-left:2px solid #fff;border-top:2px solid #fff;transform:rotate(45deg)}
@@ -228,11 +228,11 @@ html,body{margin:0;height:100%;background:#000;color:#efe9de;font:15px/1.5 Inter
 .film.reel0 .rail.r0 .ri{pointer-events:auto}
 .info.i0 .cap:empty{display:none}
 
-#s5{position:absolute;inset:0;z-index:13;background:#000;transform:translateY(100%);pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1);display:flex;align-items:center;justify-content:center}
+#s5{position:absolute;inset:0;z-index:13;background:#000;transform:translateY(calc(100% + 3px));pointer-events:none;transition:transform .75s cubic-bezier(.22,.8,.2,1);display:flex;align-items:center;justify-content:center}
 #s5.on{transform:none}
 #s5 video{width:100%;height:auto;max-height:100%;display:block;background:#000;transition:opacity 2s ease}
 #s5 video.fade{opacity:.35}
-.stage.reel3 #s4.on{transform:translateY(-100%)}
+.stage.reel3 #s4.on{transform:translateY(calc(-100% - 3px))}
 .rail.r3{transform:translateY(60px);opacity:0}
 .film.reel3 .rail.r1,.film.reel3 .rail.r2{transform:translateY(-60px);opacity:0}
 .film.reel3 .rail.r3{transform:none;opacity:1}
@@ -570,14 +570,14 @@ ${stand(110,410,'#4b2a7a','#1d1d1d','<path d="M93 434 L110 446 L127 434" stroke=
 
 const photo={0:'img/lccc.jpg',1:'img/temple.jpg',3:'img/tennis.jpg'};
 const seq=[0,1,5,2,3,4,7,6];
-const item=k=>k===7?{img:'img/factory.jpg',pos:'50% 50%',o:7}:Object.assign(photo[k]?{img:photo[k],tag:shots[k].tag,pos:k==1?'50% 70%':'50% 50%'}:{...shots[k]},{o:k});
+const item=k=>k===7?{img:'img/factory.jpg',pos:'50% 50%',o:7}:Object.assign(photo[k]?{img:photo[k],tag:shots[k].tag,pos:k==1?'50% 70%':'50% 50%',fit:k==1?'contain':'cover'}:{...shots[k]},{o:k});
 const order=seq.map(item);
 const desc=[['* Strength and Conditioning Coach at Leicestershire CCC *','top:8%;left:6%;right:6%;text-align:center'],['* 3–7× Hanuman Chalisa and 108 Gayathri japam *','top:6%;left:6%;right:6%;text-align:center'],['* Back to long distance running *','top:11%;left:6%;right:6%;text-align:center'],['* Strength and Conditioning Coach at Loughborough Sport tennis *','top:6%;left:6%;right:6%;text-align:center'],['* Reading books at least 30–45 mins a day *','top:7%;left:6%;right:6%;text-align:center'],['* Taking online therapy, once a week for general and one with Ram for ADHD *','top:35%;right:3%;max-width:60%;text-align:right'],['* I didn’t want to get influenced by the reels, so with a small hope, doing things to keep me alive *','top:35%;right:3%;max-width:60%;text-align:right'],['* Part time for extra money, 4–5 days of 8 hours a day *','']];
 const me=[{x:'right',w:78,f:'brightness(1.02)'},{x:'left',w:74,f:'sepia(.18) saturate(1.05) brightness(.97)'},{x:'right',w:76,f:'brightness(1.04)'},{x:'left',w:74,f:'sepia(.08) hue-rotate(-8deg) brightness(.98)'},{x:'left',w:72,f:'sepia(.15) brightness(.9)'},{x:'left',w:72,f:'sepia(.22) saturate(1.08) brightness(1.02)'},{x:'left',w:72,f:'sepia(.12) brightness(.96)'}];
 const stage=document.getElementById('stage'),vig=stage.querySelector('.vig'),folder=document.getElementById('folder');
 const N=order.length;
 const cards=order.map((s,k)=>{const d=document.createElement('div');d.className='card';
-d.innerHTML=`<div class="pic">${s.img?`<img src="${s.img}" alt="" style="object-position:${s.pos}">`:`<svg viewBox="0 100 390 500" preserveAspectRatio="xMidYMid slice"><rect x="-100" width="590" height="640" fill="${s.floor}"/>${s.svg}</svg>`}</div><div class="cap">${desc[s.o][0]}</div>`;
+d.innerHTML=`<div class="pic">${s.img?`<img src="${s.img}" alt="" style="object-position:${s.pos};object-fit:${s.fit||'cover'}">`:`<svg viewBox="0 100 390 500" preserveAspectRatio="xMidYMid slice"><rect x="-100" width="590" height="640" fill="${s.floor}"/>${s.svg}</svg>`}</div><div class="cap">${desc[s.o][0]}</div>`;
 stage.insertBefore(d,vig);return d});
 const sub=document.querySelector('.sub');
 const labs=order.map(s=>{const l=document.createElement('div');l.className='lab';l.textContent=desc[s.o][0].replace(/^\*\s*|\s*\*$/g,'');stage.insertBefore(l,vig);return l});
