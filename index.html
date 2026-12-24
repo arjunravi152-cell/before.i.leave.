@@ -285,8 +285,8 @@ window.leaveR0=begin;
 if(window.__noR0||!v){window.__r0=false;s0&&s0.classList.add('gone');addEventListener('DOMContentLoaded',()=>{});setTimeout(()=>{left=true;window.__beginFilm&&__beginFilm()},0);return}
 window.__r0=true;st.classList.add('reel0');film.classList.add('reel0');let __seek=0;try{const sk=sessionStorage.getItem('r0seek');if(sk!=null){__seek=parseFloat(sk)||0;sessionStorage.removeItem('r0seek')}}catch(_){}const applySeek=()=>{if(__seek>0){try{v.currentTime=__seek}catch(_){}}__seek=0};v.addEventListener('loadedmetadata',applySeek);v.addEventListener('canplay',()=>{if(__seek>0)applySeek()});
 const play=()=>{const p=v.play();if(p&&p.catch)p.catch(()=>{if(!v.muted){v.muted=true;v.play().catch(()=>{})}})};
-const load=i=>{idx=i;v.__mp=false;v.src=PARTS[i];try{v.load()}catch(_){}v.muted=gest?!!window.__um:v.muted;play()};
-v.muted=!!window.__um;let hlsMode=false;
+const load=i=>{idx=i;v.__mp=false;v.src=PARTS[i];try{v.load()}catch(_){}v.muted=gest?!!window.__um:true;play()};
+v.muted=true;let hlsMode=false;
 const fallback=()=>{hlsMode=false;s0.classList.add('hint')};
 const HLS='r0/index.m3u8',HEVC='video/mp4; codecs="avc1.640028,mp4a.40.2"';
 const kick=()=>{if(window.__coverDone)play();else window.__afterCover=play};
